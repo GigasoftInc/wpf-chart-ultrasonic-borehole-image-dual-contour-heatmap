@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34928.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WirelineUbi", "WirelineUbi.csproj", "{C2D3E4F5-A6B7-8901-CDEF-345678901ABC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2D3E4F5-A6B7-8901-CDEF-345678901ABC}.Debug|x64.ActiveCfg = Debug|x64
+		{C2D3E4F5-A6B7-8901-CDEF-345678901ABC}.Debug|x64.Build.0 = Debug|x64
+		{C2D3E4F5-A6B7-8901-CDEF-345678901ABC}.Release|x64.ActiveCfg = Release|x64
+		{C2D3E4F5-A6B7-8901-CDEF-345678901ABC}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3E4F5A6-B7C8-9012-DEFA-456789012BCD}
+	EndGlobalSection
+EndGlobal
